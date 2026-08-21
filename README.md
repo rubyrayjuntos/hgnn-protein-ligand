@@ -28,5 +28,5 @@ The model is showing **early signs of meaningful binding inference** — predict
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/ray-swan-b973525/)
-- [Portfolio](http://rayswan.ai)
+- [Portfolio](http://rswan.org)
 
